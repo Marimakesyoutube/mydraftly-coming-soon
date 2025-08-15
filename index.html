@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mydraftly — Draft once. Publish everywhere.</title>
+  <meta name="description" content="Draft once. Publish everywhere. A quiet toolkit for creators to turn one draft into many listings.">
+  <meta property="og:title" content="mydraftly — Draft once. Publish everywhere.">
+  <meta property="og:description" content="A quiet toolkit for creators and solopreneurs.">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="gradient"></div>
+  <div class="container">
+    <header class="brand">
+      <img src="/logo.svg" class="logo" alt="mydraftly logo" />
+      <span class="badge">coming soon</span>
+    </header>
+    <main class="hero">
+      <h1>Draft once.<br/>Publish everywhere.</h1>
+      <p>A clean toolkit for creators & solopreneurs to turn one draft into listings across marketplaces — quietly, efficiently, repeatless.</p>
+
+      <div class="card">
+        <ul class="features">
+          <li class="feature"><strong>Write once</strong> — create a product in one editor.</li>
+          <li class="feature"><strong>Auto-adapt</strong> — platform-aware titles, tags, images.</li>
+          <li class="feature"><strong>Export kits</strong> — KDP/Notion bundles in a click.</li>
+        </ul>
+      </div>
+
+      <form class="cta" action="https://formspree.io/f/your-form-id" method="POST">
+        <input type="email" name="email" placeholder="Enter your email for early access" required>
+        <button type="submit">Get early access</button>
+      </form>
+      <div class="subtext">We’ll only email when we launch. No spam, ever.</div>
+    </main>
+
+    <section class="footer">
+      <div class="small">© <span id="year"></span> mydraftly</div>
+      <div class="small"><a href="mailto:hello@mydraftly.com">hello@mydraftly.com</a></div>
+    </section>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
